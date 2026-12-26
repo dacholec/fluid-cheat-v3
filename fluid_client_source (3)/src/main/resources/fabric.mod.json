@@ -1,0 +1,22 @@
+{
+ "schemaVersion": 1,
+ "id": "singleclient",
+ "version": "1.0.0",
+ "name": "FLUID CLIENT",
+ "icon": "assets/singleclient/textures/icon.png",
+ "environment": "client",
+ "entrypoints": {
+  "client": [
+   "menu.Main"
+  ]
+ },
+ "depends": {
+  "minecraft": "1.21.11",
+  "fabric-api": "*"
+ },
+ "jars": [
+  {
+   "file": "META-INF/jars/fluid-4.3.0.jar"
+  }
+ ]
+}
